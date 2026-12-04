@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Leadership · Vintunnnaa</title>
+<meta name="description" content="Vintunnnaa, Kotha Sai Santosh: director, actor, cinematographer, community leader and software developer. Every Frame tells a story." />
+<meta name="theme-color" content="#FFF21A" />
+<link rel="stylesheet" href="fonts.css" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="pages.css" />
+<link rel="preload" href="assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+</head>
+<body>
+<svg id="shutter" class="shutter" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="none">
+  <defs><mask id="apMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="900">
+    <rect id="apWhite" x="0" y="0" width="1440" height="900" fill="#fff"/>
+    <polygon id="apHole" points="720,450 720,450 720,450 720,450 720,450 720,450" fill="#000"/>
+  </mask></defs>
+  <rect id="apBlack" x="0" y="0" width="1440" height="900" fill="#171717" mask="url(#apMask)"/>
+</svg>
+<div class="flash" id="flash" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<a class="corner-logo" href="index.html">VINTUNNNAA<span>.</span></a>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="dot"><i></i><i></i></span><span class="lbl">Menu</span></button>
+<nav class="menu" id="menu" aria-label="Pages">
+  <ol>
+<li><a href="index.html"><span class="n">01</span><span class="t">Home</span></a></li>
+<li><a href="reel.html"><span class="n">02</span><span class="t">Reel</span></a></li>
+<li><a href="films.html"><span class="n">03</span><span class="t">Filmography</span></a></li>
+<li><a href="camera.html"><span class="n">04</span><span class="t">Cinematography</span></a></li>
+<li><a href="lookbook.html"><span class="n">05</span><span class="t">Lookbook</span></a></li>
+<li><a href="leadership.html"><span class="n">06</span><span class="t">Leadership</span></a></li>
+<li><a href="tech.html"><span class="n">07</span><span class="t">Tech</span></a></li>
+<li><a href="contact.html"><span class="n">08</span><span class="t">Contact</span></a></li>
+  </ol>
+  <p class="menu-foot">Every Frame tells a story. · Hyderabad</p>
+</nav>
+
+
+<main>
+<section class="lead-head sec-y">
+  <h1 data-split>Lead<span>.</span><br/>The room.</h1>
+</section>
+<section class="lead-grid sec-y">
+  <div class="lead-photo rv-s">
+    <div class="media"><img src="assets/img/22.08.46__1_.jpg" alt="Stage portrait" /></div>
+    <div class="lead-stats">
+      <div><strong data-count="30">0</strong><span>+ events coordinated</span></div>
+      <div><strong data-count="30">0</strong><span>K+ attendees</span></div>
+      <div><strong data-count="100">0</strong><span>+ students led</span></div>
+    </div>
+  </div>
+  <ol class="tl">
+    <li class="taara rv-3d"><span class="flag">FEATURED</span><time>Jun 2026 · Now</time><h3>Founder, Taara Community</h3><p>A filmmaking community and OTT platform in Hyderabad. The next chapter, built around stories from the people in it.</p></li>
+    <li class="rv-3d"><time>Sep 2024 · Now</time><h3>Founder & Lead Coordinator, MRU Film Club</h3><p>Built a student community, its processes and its website. Ran guest sessions and workshops.</p></li>
+    <li class="rv-3d"><time>Aug 2023 · Now</time><h3>IT Department Student Coordinator</h3><p>Hackathons and technical workshops, from registration to speaker outreach and on-day execution.</p></li>
+    <li class="rv-3d"><time>Jan 2023 · Now</time><h3>Technical Events Organizer</h3><p>Entrepreneurship sessions, AR/VR demos and innovation workshops.</p></li>
+    <li class="rv-3d"><time>Sep 2021 – Mar 2022</time><h3>Direction Lead, Netflix</h3><p>Direction lead role for the Netflix program.</p></li>
+  </ol>
+</section>
+<section class="sec-k" style="padding:130px 6vw;text-align:center">
+  <h2 class="display" style="font-size:clamp(70px,12vw,200px)" data-scramble="NEXT: TECH">NEXT: TECH</h2>
+  <div style="margin-top:34px"><a class="pill" href="tech.html" style="background:#A66BFF;color:#171717">Tech and code →</a></div>
+</section>
+</main>
+
+<div class="lightbox" id="lightbox" hidden style="position:fixed;inset:0;background:rgba(255,242,26,.94);z-index:950;display:grid;place-items:center;padding:40px">
+  <img id="lbImg" alt="" style="max-width:min(900px,92vw);max-height:86vh;border-radius:20px;box-shadow:0 30px 80px rgba(23,23,23,.35)" />
+</div>
+<footer class="foot3">
+  <p class="foot3-kicker">Follow the frames</p>
+  <a class="foot3-handle mag" href="https://www.instagram.com/vintunnnaa_santosh" target="_blank" rel="noopener" data-cursor="OPEN"><span class="at">@</span>vintunnnaa_santosh<span class="arr">↗</span></a>
+  <div class="foot3-bottom">
+    <span>© <span id="year"></span> Vintunnnaa · Kotha Sai Santosh</span>
+    <span>Hyderabad</span>
+  </div>
+</footer>
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<script src="assets/js/lenis.min.js"></script>
+
+<script src="app.js"></script>
+</body>
+</html>

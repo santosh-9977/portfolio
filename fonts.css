@@ -1,0 +1,36 @@
+@font-face{font-family:"Bebas Neue";src:url(assets/fonts/bebas-neue-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url(assets/fonts/inter-latin-800-normal.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/instrument-serif-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+
+/* ---------- upgrade layer ---------- */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* split-line reveal */
+.line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.line>span{display:inline-block;will-change:transform}
+.word{display:inline-block;overflow:hidden;vertical-align:top}
+.word>span{display:inline-block;will-change:transform}
+
+/* custom cursor */
+.cur{position:fixed;left:0;top:0;z-index:990;pointer-events:none;display:grid;place-items:center;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#171717;transition:width .45s cubic-bezier(.2,.7,.1,1),height .45s cubic-bezier(.2,.7,.1,1),margin .45s cubic-bezier(.2,.7,.1,1),background .3s,color .3s}
+.cur span{font-family:"Bebas Neue",sans-serif;font-size:14px;letter-spacing:.14em;color:#FFF21A;opacity:0;transition:opacity .25s}
+.cur.big{width:92px;height:92px;margin:-46px 0 0 -46px;background:#A66BFF}
+.cur.big span{opacity:1}
+.cur.hide{opacity:0}
+@media (hover:none),(max-width:900px){.cur{display:none}}
+
+/* magnetic */
+.mag{will-change:transform}
+
+/* flip clone (shared element transition) */
+.flip-clone{position:fixed;z-index:880;overflow:hidden;pointer-events:none;background:#171717;border-radius:22px}
+.flip-clone img,.flip-clone video{width:100%;height:100%;object-fit:cover;display:block}
+
+/* mosaic full-frame */
+.mosaic-center{position:absolute;inset:0;z-index:2;overflow:hidden;background:#171717}
+.mosaic-center video,.mosaic-center img{width:100%;height:100%;object-fit:cover}
